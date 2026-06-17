@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <h1> Travel reservation form</h1>
+ <b>* denotes mandotory</b><br><br>
+ <form>
+    <div>
+        <label> Full name*:</label><br>
+        <input type="text" id="full name" name="full name" placeholder="First name Last name" required/>
+    </div>
+    <div>
+        <label> Email address*:</label><br>
+        <input type="email" name="email" id="email" placeholder="EMAIL_ADDRESS" required/>
+    </div>
+    <div>
+        <label> Select Tour Package*:</label><br>
+        <select>
+            <option value="Goa"> Goa</option>
+            <option value=" swing"> Swing</option>
+            <option value="zoo"> Zoo</option>
+        </select>
+    </div>
+    <div>
+        <label> Arrival date*:</label><br>
+        <input type="text" name="dob" placeholder="m/d/y"/>
+    </div>
+    <div>
+        <label>Number of persons*:</label><br>
+        <input name="number of persons" id="number of person" placeholder="UNKNOWN_TYPE"/> 
+    </div>
+    <div>
+        What would you want to avail?*<br>
+        <label> Boarding</label>
+        <input type="checkbox" name="What would you want to avail"/><br>
+        <label> Fooding</label>
+        <input type="checkbox" name="What would you want to avail"/><br>
+        <label> Sight seeing</label>
+        <input type="checkbox" name="What would you want to avail"/><br>
+    </div>
+    <div>
+        <label> Discount Coupon Code:</label><br>
+        <input placeholder="UNKNOWN_ TYPE"/>
+    </div>
+    <div>
+        Terms and conditions* <br>
+        <label> I agree</label>
+        <input type="radio" name="Terms and conditions"/>
+        <label> I disagree</label>
+        <input type="radio" name="Terms and conditions"/>
+    </div>
+    <div>
+        <button type="submit"> complete reservation</button>
+    </div>
+ </form>   
+</body>
+</html>

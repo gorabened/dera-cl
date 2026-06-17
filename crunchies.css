@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+    /* box-sizzing: border-box puts everything in a box though in a section you can put a border in case you want to put a particular section in a box  */
+    header{
+        background-color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        position: sticky;
+        top: 0;
+        /* makes a particular element stays parmernent while the others slides under it mostly used for the header  */
+    }
+    .head-div{
+        display: flex;
+        justify-content: space-between;
+        padding: 30px;
+        align-items: center;
+    }
+    .logo{
+        display: flex;
+        gap: 25px;
+        align-items: center;
+        /* justify-content: center; */
+    }
+    .logo div{
+        display:flex;
+        gap: 10px;
+    }
+    .logo i{
+        color: red;
+        font-weight: bolder;
+    }
+    .logo div p{
+        font-size: 13px;
+        /* margin-top: 5px; */
+    }
+    nav ul{
+        display: flex;
+        gap: 30px;
+        list-style: none;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: #514d51;
+        padding: 8px 12px;
+        /* font-size: 18px;
+        font-weight: 500; */
+    }
+    nav ul li a:hover{
+        color: red;
+        border-radius: 10px;
+        background-color:#f0eded;
+        transition: 0.3s;
+    }
+    .cart{
+        color: red;
+        font-weight: bolder;
+    }
+    #sect-2{
+        display: flex;
+        margin: 20px 30px 20px 30px;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .mine{
+        width: 50%;
+        color: red;
+        padding-top: 10%;
+        margin-top: 0%;
+    }
+    .mine h2{
+        font-size: large;
+        font-weight: bolder;
+
+    }
+
+
+
+
+
+    #menu-section{
+    border: 1px solid black;
+    margin: auto;
+    width: 80%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    }
+   #div1-border{
+    border-bottom: 8px solid red;
+    margin: auto;
+    width: 40%;
+    border-radius: 5px;
+   }
+   #images-div{
+    display: grid;
+    /* grid can handle the alignment of elements in both direction unlike flex and at teh smae time. */
+    grid-template-columns:repeat(3, 1fr);
+    /* grid-template-columns handles the column while grid-template-rows handles the rows. fr means fraction */
+    gap: 20px;
+    padding-top:25px;
+    padding-bottom: 25px;
+    /* grid also uses gap just like flex */
+   }
+   #images-div img{
+    border-radius: 10px;
+    /* border radius is used to curve the edge of an object or element */
+    width: 100%;
+    height:200px;
+    object-fit: cover; }
+    /* if you need just the column to have the gap you can use the column-gap or if its the row you want to have the gap you use the row-gap  */
